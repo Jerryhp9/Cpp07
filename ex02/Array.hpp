@@ -1,8 +1,6 @@
 #ifndef ARRAY_HPP
 #define ARRAY_HPP
 
-//!why does template function and class needs to be implemented in the header?
-
 # include <stdexcept>
 
 template <typename T>
